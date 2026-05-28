@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Tareas CRUD</title>
+
+    <!-- Enlace al archivo CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Contenedor principal -->
+    <div class="container">
+
+        <!-- Título -->
+        <h1>📝 Lista de Tareas</h1>
+
+        <!-- Formulario para agregar tareas -->
+        <div class="task-input">
+
+            <!-- Campo de texto -->
+            <input 
+                type="text" 
+                id="taskInput" 
+                placeholder="Escribe una tarea..."
+            >
+
+            <!-- Botón agregar -->
+            <button id="addTaskBtn">
+                Agregar
+            </button>
+
+        </div>
+
+        <!-- Lista donde aparecerán las tareas -->
+        <ul id="taskList"></ul>
+
+    </div>
+
+    <!-- Enlace al archivo JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

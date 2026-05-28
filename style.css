@@ -1,0 +1,169 @@
+/* ===== RESET BÁSICO ===== */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== ESTILO GENERAL ===== */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* ===== CONTENEDOR PRINCIPAL ===== */
+.container{
+    width: 100%;
+    max-width: 500px;
+
+    background: white;
+    padding: 30px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* ===== TITULO ===== */
+.container h1{
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* ===== INPUT Y BOTON ===== */
+.task-input{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.task-input input{
+    flex: 1;
+    padding: 12px;
+
+    border: 2px solid #ddd;
+    border-radius: 10px;
+
+    font-size: 16px;
+
+    outline: none;
+
+    transition: 0.3s;
+}
+
+/* Efecto al hacer click en input */
+.task-input input:focus{
+    border-color: #4facfe;
+}
+
+/* BOTON AGREGAR */
+.task-input button{
+    padding: 12px 18px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: #4facfe;
+    color: white;
+
+    cursor: pointer;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+/* Efecto hover */
+.task-input button:hover{
+    background: #2196f3;
+}
+
+/* ===== LISTA ===== */
+#taskList{
+    list-style: none;
+}
+
+/* ===== TAREA ===== */
+.task{
+    background: #f5f5f5;
+
+    padding: 15px;
+    margin-bottom: 10px;
+
+    border-radius: 12px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    animation: aparecer 0.3s ease;
+}
+
+/* Animación */
+@keyframes aparecer{
+    from{
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* TEXTO DE LA TAREA */
+.task span{
+    flex: 1;
+    color: #333;
+    font-size: 16px;
+}
+
+/* ===== BOTONES ===== */
+.buttons{
+    display: flex;
+    gap: 10px;
+}
+
+/* Botón editar */
+.edit-btn{
+    background: #ffc107;
+    color: white;
+
+    border: none;
+    padding: 8px 12px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+}
+
+/* Botón eliminar */
+.delete-btn{
+    background: #f44336;
+    color: white;
+
+    border: none;
+    padding: 8px 12px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+}
+
+/* Efecto hover */
+.edit-btn:hover{
+    background: #e0a800;
+}
+
+.delete-btn:hover{
+    background: #d32f2f;
+}
